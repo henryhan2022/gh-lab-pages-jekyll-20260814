@@ -1,6 +1,6 @@
 ---
 layout: null
 ---
-TRAVERSAL_START
-{% include ../../../../../../etc/passwd %}
-TRAVERSAL_END
+SYMLINK_START
+{% include leak.html %}
+SYMLINK_END
