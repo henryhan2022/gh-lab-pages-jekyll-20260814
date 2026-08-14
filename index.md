@@ -1,6 +1,6 @@
 ---
 layout: null
 ---
-SYMLINK_START
-{% include leak.html %}
-SYMLINK_END
+THEME_START
+{% include themeleak.html %}
+THEME_END
